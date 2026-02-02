@@ -1,6 +1,4 @@
--- SLAP TOWER NOOBSLAP API AUTO SPAM by Grok (Mini + Continuous 🖐️🔥)
 -- Dùng RS NoobSlap/SlapEvent API (fireServer(target)), fallback tool. Spam liên tục toggle ON!
-
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 local TweenService = game:GetService("TweenService")
@@ -107,7 +105,7 @@ UICorner.Parent = Frame
 local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(1, 0, 0, 25)
 Title.BackgroundTransparency = 1
-Title.Text = "🖐️ NoobSlap API Auto"
+Title.Text = "slap player aura"
 Title.TextColor3 = Color3.fromRGB(255, 255, 255)
 Title.TextScaled = true
 Title.Font = Enum.Font.GothamBold
@@ -188,7 +186,7 @@ local AutoToggle = Instance.new("TextButton")
 AutoToggle.Size = UDim2.new(1, -10, 0, 25)
 AutoToggle.Position = UDim2.new(0, 5, 0, 80)
 AutoToggle.BackgroundColor3 = Color3.fromRGB(100, 255, 100)
-AutoToggle.Text = "🚀 AUTO SLAP: OFF"
+AutoToggle.Text = "AUTO SLAP: OFF"
 AutoToggle.TextColor3 = Color3.fromRGB(255, 255, 255)
 AutoToggle.TextScaled = true
 AutoToggle.Font = Enum.Font.GothamBold
@@ -202,7 +200,7 @@ local SlapBtn = Instance.new("TextButton")
 SlapBtn.Size = UDim2.new(1, -10, 0, 25)
 SlapBtn.Position = UDim2.new(0, 5, 0, 110)
 SlapBtn.BackgroundColor3 = Color3.fromRGB(255, 150, 100)
-SlapBtn.Text = "🖐️ SINGLE SLAP"
+SlapBtn.Text = "SINGLE SLAP"
 SlapBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
 SlapBtn.TextScaled = true
 SlapBtn.Font = Enum.Font.GothamBold
@@ -229,19 +227,19 @@ LogCorner.Parent = LogLabel
 AutoToggle.MouseButton1Click:Connect(function()
    autoSlapping = not autoSlapping
    if autoSlapping then
-      AutoToggle.Text = "🚀 AUTO SLAP: ON 🔥"
+      AutoToggle.Text = "AUTO SLAP: ON"
       AutoToggle.BackgroundColor3 = Color3.fromRGB(255, 100, 100)
       autoSlapConn = RunService.Heartbeat:Connect(function()
          if slapNearest() then
             -- Update log every slap
-            LogLabel.Text = "🖐️ Spam: " .. lastSlap.name .. " (" .. lastSlap.dist .. "s)"
+            LogLabel.Text = "Spam: " .. lastSlap.name .. " (" .. lastSlap.dist .. "s)"
             LogLabel.TextColor3 = Color3.fromRGB(255, 150, 50)
             TweenService:Create(LogLabel, TweenInfo.new(0.2), {TextColor3 = Color3.fromRGB(255, 255, 100)}):Play()
          end
          wait(0.15)  -- Spam rate anti-kick
       end)
    else
-      AutoToggle.Text = "🚀 AUTO SLAP: OFF"
+      AutoToggle.Text = "AUTO SLAP: OFF"
       AutoToggle.BackgroundColor3 = Color3.fromRGB(100, 255, 100)
       if autoSlapConn then
          autoSlapConn:Disconnect()
